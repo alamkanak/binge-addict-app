@@ -82,6 +82,10 @@
         "body": "Si vous activez le partage des données d’utilisation, l’app envoie à PostHog aux États-Unis un identifiant d’installation aléatoire, la date et l’heure, la version de l’app et son numéro de compilation, ainsi que des événements liés aux premiers pas, au résultat de la connexion à Trakt, aux ajouts à la liste à voir et au marquage des titres comme vus. Ces événements excluent les titres, les recherches, les données du compte et les identifiants de connexion. L’app n’enregistre pas votre écran et n’utilise pas ces événements à des fins publicitaires. Vous pouvez activer ou désactiver le partage sur l’écran d’accueil ou dans Profil → Préférences d’affichage. Le désactiver empêche cette installation d’envoyer de nouvelles statistiques d’utilisation à PostHog."
       },
       {
+        "title": "Rapports de plantage facultatifs",
+        "body": "Si vous activez Partager les rapports de plantage, Firebase Crashlytics reçoit les traces de pile, des identifiants d’installation, la version de l’app, le modèle de l’appareil et des informations sur le système pour diagnostiquer les plantages. L’app ne joint ni votre compte Trakt ni votre historique de visionnage. Firebase commence à supprimer les données de plantage et les identifiants associés après 90 jours."
+      },
+      {
         "title": "Les avis que vous envoyez",
         "body": "Lorsque vous envoyez un avis sur l’app, PostHog, aux États-Unis, reçoit votre réponse et vos commentaires. Si vous indiquez une adresse e-mail, le développeur peut l’utiliser pour vous répondre. Chaque envoi a son propre identifiant, distinct de votre compte Trakt et des statistiques d’utilisation. PostHog conserve les événements d’utilisation et les avis pendant un an. Si vous indiquez une adresse de réponse, PostHog la conserve aussi dans un profil propre à cet envoi. Pour demander la suppression de l’avis et du profil associé, écrivez à l’assistance avec la référence affichée après l’envoi ou depuis l’adresse fournie."
       },
@@ -166,6 +170,10 @@
       {
         "title": "Analyse facultative de l’utilisation",
         "body": "Vous pouvez activer ou désactiver le partage sur l’écran d’accueil ou dans Profil → Préférences d’affichage. Le désactiver empêche cette installation d’envoyer de nouvelles statistiques d’utilisation à PostHog."
+      },
+      {
+        "title": "Rapports de plantage facultatifs",
+        "body": "Activez ou désactivez le partage des rapports de plantage sur l’écran d’accueil ou dans Profil → Préférences de visionnage. La désactivation arrête l’envoi de nouveaux rapports."
       },
       {
         "title": "Effacer les données de cet appareil",

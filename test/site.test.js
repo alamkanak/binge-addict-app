@@ -39,6 +39,8 @@ for (const locale of ['en', 'fr', 'es']) {
     for (const page of ['privacy', 'data']) {
       const html = readFileSync(new URL(prefix + page + '/index.html', output), 'utf8');
       assert.match(html, /PostHog/);
+      assert.match(html, /crash reports|rapports de plantage|informes de fallos/i);
+      if (page === 'privacy') assert.match(html, /Firebase Crashlytics/);
       assert.doesNotMatch(html, /<script\b/i);
     }
   });

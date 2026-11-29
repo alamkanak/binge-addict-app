@@ -82,6 +82,10 @@
         "body": "Si activas el uso compartido de datos, la app envía a PostHog en Estados Unidos un identificador aleatorio de instalación, fechas y horas, la versión y compilación de la app y eventos de los primeros pasos, el resultado de la conexión con Trakt, los títulos añadidos a la lista y las acciones de marcar como visto. Se excluyen títulos, búsquedas, datos de la cuenta y credenciales. La app no graba la pantalla ni utiliza estos eventos para publicidad. Puedes activar o desactivar el envío en la pantalla de bienvenida o en Perfil → Preferencias de visualización. Al desactivarlo, esta instalación deja de enviar nuevos eventos de uso a PostHog."
       },
       {
+        "title": "Informes de fallos opcionales",
+        "body": "Al activar Compartir informes de fallos, Firebase Crashlytics recibe trazas de pila, identificadores de instalación, la versión de la app, el modelo de dispositivo y datos del sistema operativo para diagnosticar fallos. La app no adjunta tu cuenta de Trakt ni tu historial de visualización. Firebase empieza a eliminar los datos de fallos y sus identificadores asociados después de 90 días."
+      },
+      {
         "title": "Las opiniones que envías",
         "body": "Cuando envías una opinión sobre la app, PostHog, en Estados Unidos, recibe tu respuesta y tus comentarios. Si incluyes un correo electrónico, el desarrollador puede usarlo para responderte. Cada envío tiene un identificador propio, independiente de tu cuenta de Trakt y de los datos de uso. PostHog conserva los eventos de uso y de opiniones durante un año. Si facilitas un correo de respuesta, PostHog también lo guarda en un perfil separado para ese envío. Para solicitar la eliminación de tu opinión y del perfil asociado, escribe a asistencia con la referencia que aparece tras el envío o desde el correo que facilitaste."
       },
@@ -166,6 +170,10 @@
       {
         "title": "Análisis opcional de uso",
         "body": "Puedes activar o desactivar el envío en la pantalla de bienvenida o en Perfil → Preferencias de visualización. Al desactivarlo, esta instalación deja de enviar nuevos eventos de uso a PostHog."
+      },
+      {
+        "title": "Informes de fallos opcionales",
+        "body": "Activa o desactiva Compartir informes de fallos en la pantalla de bienvenida o en Perfil → Preferencias de visualización. Al desactivarlo se dejan de enviar nuevos informes."
       },
       {
         "title": "Borrar los datos de este dispositivo",

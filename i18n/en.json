@@ -82,6 +82,10 @@
         "body": "If you turn on Share usage analytics, the app sends PostHog in the United States a random installation identifier, timestamps, app version and build, and events for onboarding, Trakt connection outcomes, watchlist saves and watched actions. Events describe the kind of action. They exclude titles, searches, account details and credentials. The app does not record your screen or use these events for advertising. You can turn usage analytics on or off at the welcome screen or in Profile → Viewing preferences. Turning it off stops this installation from sending new usage analytics events to PostHog."
       },
       {
+        "title": "Optional crash reports",
+        "body": "When you turn on Share crash reports, Firebase Crashlytics receives crash stack traces, installation identifiers, app version, device model and operating system details to help diagnose crashes. The app does not attach your Trakt account or viewing history. Firebase starts deleting crash data and associated identifiers after 90 days."
+      },
+      {
         "title": "Feedback you choose to send",
         "body": "When you submit app feedback, PostHog in the United States receives your answer and any comments you enter. If you include an email address, the developer can use it to reply to that submission. Each submission has its own identifier, separate from your Trakt account and usage analytics. PostHog keeps usage and feedback events for one year. If you send a reply address, PostHog also stores it on a separate profile for that submission. To request deletion of the feedback event and any matching reply profile, email support with the reference shown after submission or write from the address you supplied."
       },
@@ -166,6 +170,10 @@
       {
         "title": "Optional app analytics",
         "body": "You can turn usage analytics on or off at the welcome screen or in Profile → Viewing preferences. Turning it off stops this installation from sending new usage analytics events to PostHog."
+      },
+      {
+        "title": "Optional crash reports",
+        "body": "Turn Share crash reports on or off on the welcome screen or in Profile → Viewing preferences. Turning it off stops future reports from being sent."
       },
       {
         "title": "Erase data on this device",
