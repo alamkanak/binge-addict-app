@@ -79,7 +79,11 @@
       },
       {
         "title": "Análisis opcional de uso",
-        "body": "Si activas el uso compartido de datos, la app envía a PostHog en Estados Unidos un identificador aleatorio de instalación, fechas y horas, la versión y compilación de la app y eventos de los primeros pasos, el resultado de la conexión con Trakt, los títulos añadidos a la lista y las acciones de marcar como visto. Se excluyen títulos, búsquedas, datos de la cuenta y credenciales. La app no graba la pantalla ni utiliza estos eventos para publicidad. Puedes activar o desactivar el envío en la pantalla de bienvenida o en Perfil → Preferencias de visualización. Al desactivarlo, se dejan de recopilar nuevos eventos de PostHog en esta instalación."
+        "body": "Si activas el uso compartido de datos, la app envía a PostHog en Estados Unidos un identificador aleatorio de instalación, fechas y horas, la versión y compilación de la app y eventos de los primeros pasos, el resultado de la conexión con Trakt, los títulos añadidos a la lista y las acciones de marcar como visto. Se excluyen títulos, búsquedas, datos de la cuenta y credenciales. La app no graba la pantalla ni utiliza estos eventos para publicidad. Puedes activar o desactivar el envío en la pantalla de bienvenida o en Perfil → Preferencias de visualización. Al desactivarlo, esta instalación deja de enviar nuevos eventos de uso a PostHog."
+      },
+      {
+        "title": "Las opiniones que envías",
+        "body": "Cuando envías una opinión sobre la app, PostHog, en Estados Unidos, recibe tu respuesta y tus comentarios. Si incluyes un correo electrónico, el desarrollador puede usarlo para responderte. Cada envío tiene un identificador propio, independiente de tu cuenta de Trakt y de los datos de uso."
       },
       {
         "title": "Visitas al sitio",
@@ -171,7 +175,7 @@
       },
       {
         "title": "Análisis opcional de uso",
-        "body": "Puedes activar o desactivar el envío en la pantalla de bienvenida o en Perfil → Preferencias de visualización. Al desactivarlo, se dejan de recopilar nuevos eventos de PostHog en esta instalación."
+        "body": "Puedes activar o desactivar el envío en la pantalla de bienvenida o en Perfil → Preferencias de visualización. Al desactivarlo, esta instalación deja de enviar nuevos eventos de uso a PostHog."
       },
       {
         "title": "Borrar los datos de este dispositivo",

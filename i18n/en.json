@@ -79,7 +79,11 @@
       },
       {
         "title": "Optional app analytics",
-        "body": "If you turn on Share usage analytics, the app sends PostHog in the United States a random installation identifier, timestamps, app version and build, and events for onboarding, Trakt connection outcomes, watchlist saves and watched actions. Events describe the kind of action. They exclude titles, searches, account details and credentials. The app does not record your screen or use these events for advertising. You can turn usage analytics on or off at the welcome screen or in Profile → Viewing preferences. Turning it off stops collection of new PostHog events on this installation."
+        "body": "If you turn on Share usage analytics, the app sends PostHog in the United States a random installation identifier, timestamps, app version and build, and events for onboarding, Trakt connection outcomes, watchlist saves and watched actions. Events describe the kind of action. They exclude titles, searches, account details and credentials. The app does not record your screen or use these events for advertising. You can turn usage analytics on or off at the welcome screen or in Profile → Viewing preferences. Turning it off stops this installation from sending new usage analytics events to PostHog."
+      },
+      {
+        "title": "Feedback you choose to send",
+        "body": "When you submit app feedback, PostHog in the United States receives your answer and any comments you enter. If you include an email address, the developer can use it to reply to that submission. Each submission has its own identifier, separate from your Trakt account and usage analytics."
       },
       {
         "title": "Visiting this site",
@@ -171,7 +175,7 @@
       },
       {
         "title": "Optional app analytics",
-        "body": "You can turn usage analytics on or off at the welcome screen or in Profile → Viewing preferences. Turning it off stops collection of new PostHog events on this installation."
+        "body": "You can turn usage analytics on or off at the welcome screen or in Profile → Viewing preferences. Turning it off stops this installation from sending new usage analytics events to PostHog."
       },
       {
         "title": "Erase data on this device",
