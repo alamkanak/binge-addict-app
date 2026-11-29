@@ -61,7 +61,7 @@
       },
       {
         "title": "Your viewing activity",
-        "body": "The app reads your Trakt username and display name, viewing history, watchlist, ratings, lists, calendar and activity from people you follow. Searches go to Trakt. Changes you make to watched status, ratings and lists are saved to Trakt. Comments you post are sent to Trakt for others to read. Your Trakt settings govern the visibility of your account activity."
+        "body": "The app reads your Trakt username and display name, viewing history, watchlist, ratings, lists, calendar and activity from people you follow. Searches go to Trakt. Changes you make to watched status, ratings and lists are saved to Trakt. Your Trakt settings govern the visibility of your account activity."
       },
       {
         "title": "What stays on your device",
@@ -83,7 +83,7 @@
       },
       {
         "title": "Feedback you choose to send",
-        "body": "When you submit app feedback, PostHog in the United States receives your answer and any comments you enter. If you include an email address, the developer can use it to reply to that submission. Each submission has its own identifier, separate from your Trakt account and usage analytics."
+        "body": "When you submit app feedback, PostHog in the United States receives your answer and any comments you enter. If you include an email address, the developer can use it to reply to that submission. Each submission has its own identifier, separate from your Trakt account and usage analytics. PostHog keeps usage and feedback events for one year. If you send a reply address, PostHog also stores it on a separate profile for that submission. To request deletion of the feedback event and any matching reply profile, email support with the reference shown after submission or write from the address you supplied."
       },
       {
         "title": "Visiting this site",
@@ -127,7 +127,7 @@
       },
       {
         "title": "Sign in or refresh your library",
-        "body": "Start in Binge Addict and choose Sign in with Trakt. Trakt currently displays the app name Series Addict. Approve access in the browser and let it return you to the app. If the library looks out of date, open Profile and choose Sync now."
+        "body": "Start in Binge Addict and choose Sign in with Trakt. Approve access in the browser and let it return you to the app. If the library looks out of date, open Profile and choose Sync now."
       },
       {
         "title": "Privacy and account requests",
@@ -144,16 +144,6 @@
         ]
       },
       {
-        "title": "Comments and reports",
-        "body": "Comments appear on Trakt. Keep discussion about the title. Harassment, threats, hate speech, sexual exploitation and spam are prohibited. To report a comment to the Binge Addict developer, email the title, author and where you saw it.",
-        "links": [
-          {
-            "label": "alam.kanak@gmail.com",
-            "href": "mailto:alam.kanak@gmail.com"
-          }
-        ]
-      },
-      {
         "title": "About the Trakt connection",
         "body": "Binge Addict uses Trakt but is not endorsed or certified by Trakt."
       }
@@ -165,7 +155,7 @@
     "sections": [
       {
         "title": "Disconnect Binge Addict",
-        "body": "In Profile, choose Sign out. To revoke the app’s access on Trakt, open Connected apps and remove Series Addict, the Trakt registration shared by both apps. This also revokes access for the original Series Addict app. Your history, ratings and lists remain available on Trakt.",
+        "body": "In Profile, choose Sign out. To revoke the app’s access on Trakt, open Connected apps and remove Binge Addict, the Trakt registration shared by both apps. This also revokes access for the original Series Addict app. Your history, ratings and lists remain available on Trakt.",
         "links": [
           {
             "label": "Manage connected apps on Trakt",
@@ -197,7 +187,7 @@
       },
       {
         "title": "Request deletion by email",
-        "body": "To delete correspondence held by the Binge Addict developer, email from the address you used for support and identify the messages to remove. You can also ask for help disconnecting an account or clearing a device. Never include passwords, sign-in links or authentication codes.",
+        "body": "To delete correspondence held by the Binge Addict developer, email from the address you used for support and identify the messages to remove. You can also ask for help disconnecting an account or clearing a device. Never include passwords, sign-in links or authentication codes. If you send a reply address, PostHog also stores it on a separate profile for that submission. To request deletion of the feedback event and any matching reply profile, email support with the reference shown after submission or write from the address you supplied.",
         "links": [
           {
             "label": "Email a deletion request",

@@ -43,3 +43,13 @@ for (const locale of ['en', 'fr', 'es']) {
     }
   });
 }
+
+for (const [locale, retention] of Object.entries({ en: 'one year', fr: 'un an', es: 'un año' })) {
+  test(locale + ' publishes feedback retention, deletion references and the production consent name', () => {
+    const prefix = locale === 'en' ? '' : locale + '/'
+    const read = page => readFileSync(new URL(prefix + page + '/index.html', output), 'utf8')
+    assert.ok(read('privacy').includes(retention))
+    assert.match(read('data'), /reference|référence|referencia/i)
+    assert.ok(!read('support').includes('Series Addict'))
+  })
+}

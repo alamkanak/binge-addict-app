@@ -61,7 +61,7 @@
       },
       {
         "title": "Tu actividad",
-        "body": "La app consulta tu identificador y tu nombre de perfil de Trakt, el historial, las listas de seguimiento y personales, las valoraciones, el calendario y la actividad de las personas que sigues. Trakt recibe tus búsquedas y guarda los cambios que hagas en las listas, el estado de visualización y las valoraciones. Los comentarios que publicas se envían a Trakt para que otros los lean. Tu configuración de Trakt determina quién puede ver la actividad de tu cuenta."
+        "body": "La app consulta tu identificador y tu nombre de perfil de Trakt, el historial, las listas de seguimiento y personales, las valoraciones, el calendario y la actividad de las personas que sigues. Trakt recibe tus búsquedas y guarda los cambios que hagas en las listas, el estado de visualización y las valoraciones. Tu configuración de Trakt determina quién puede ver la actividad de tu cuenta."
       },
       {
         "title": "Datos en tu dispositivo",
@@ -83,7 +83,7 @@
       },
       {
         "title": "Las opiniones que envías",
-        "body": "Cuando envías una opinión sobre la app, PostHog, en Estados Unidos, recibe tu respuesta y tus comentarios. Si incluyes un correo electrónico, el desarrollador puede usarlo para responderte. Cada envío tiene un identificador propio, independiente de tu cuenta de Trakt y de los datos de uso."
+        "body": "Cuando envías una opinión sobre la app, PostHog, en Estados Unidos, recibe tu respuesta y tus comentarios. Si incluyes un correo electrónico, el desarrollador puede usarlo para responderte. Cada envío tiene un identificador propio, independiente de tu cuenta de Trakt y de los datos de uso. PostHog conserva los eventos de uso y de opiniones durante un año. Si facilitas un correo de respuesta, PostHog también lo guarda en un perfil separado para ese envío. Para solicitar la eliminación de tu opinión y del perfil asociado, escribe a asistencia con la referencia que aparece tras el envío o desde el correo que facilitaste."
       },
       {
         "title": "Visitas al sitio",
@@ -127,7 +127,7 @@
       },
       {
         "title": "Iniciar sesión o actualizar la biblioteca",
-        "body": "Inicia sesión con Trakt desde Binge Addict. Trakt muestra actualmente el nombre Series Addict. Autoriza el acceso en el navegador y deja que te devuelva a la app. Si los cambios no aparecen en tu biblioteca, abre Perfil y elige Sincronizar."
+        "body": "Inicia sesión con Trakt desde Binge Addict. Autoriza el acceso en el navegador y deja que te devuelva a la app. Si los cambios no aparecen en tu biblioteca, abre Perfil y elige Sincronizar."
       },
       {
         "title": "Privacidad y solicitudes sobre la cuenta",
@@ -144,16 +144,6 @@
         ]
       },
       {
-        "title": "Comentarios y denuncias",
-        "body": "Los comentarios se publican en Trakt. Centra la conversación en la película o la serie. Se prohíben el acoso, las amenazas, el discurso de odio, la explotación sexual y el spam. Para denunciar un comentario al desarrollador de Binge Addict, envía por correo el título, el nombre de su autor y dónde lo viste.",
-        "links": [
-          {
-            "label": "alam.kanak@gmail.com",
-            "href": "mailto:alam.kanak@gmail.com"
-          }
-        ]
-      },
-      {
         "title": "Acerca de la conexión con Trakt",
         "body": "Binge Addict utiliza Trakt. Trakt no avala ni certifica Binge Addict."
       }
@@ -165,7 +155,7 @@
     "sections": [
       {
         "title": "Desconectar Binge Addict",
-        "body": "En Perfil, elige Cerrar sesión. Para revocar el acceso desde Trakt, abre las aplicaciones conectadas y elimina Series Addict, el nombre que comparten las dos apps en Trakt. Esto también revoca el acceso de la app Series Addict original. El historial, las valoraciones y las listas se conservan en Trakt.",
+        "body": "En Perfil, elige Cerrar sesión. Para revocar el acceso desde Trakt, abre las aplicaciones conectadas y elimina Binge Addict, el nombre que comparten las dos apps en Trakt. Esto también revoca el acceso de la app Series Addict original. El historial, las valoraciones y las listas se conservan en Trakt.",
         "links": [
           {
             "label": "Gestionar aplicaciones conectadas a Trakt",
@@ -197,7 +187,7 @@
       },
       {
         "title": "Solicitar la eliminación por correo",
-        "body": "Para borrar la correspondencia que conserva el desarrollador de Binge Addict, escribe desde el correo que usaste para solicitar ayuda e indica qué mensajes deseas eliminar. También puedes pedir ayuda para desconectar una cuenta o borrar datos de un dispositivo. Nunca envíes contraseñas, enlaces de inicio de sesión ni códigos de autenticación.",
+        "body": "Para borrar la correspondencia que conserva el desarrollador de Binge Addict, escribe desde el correo que usaste para solicitar ayuda e indica qué mensajes deseas eliminar. También puedes pedir ayuda para desconectar una cuenta o borrar datos de un dispositivo. Nunca envíes contraseñas, enlaces de inicio de sesión ni códigos de autenticación. Si facilitas un correo de respuesta, PostHog también lo guarda en un perfil separado para ese envío. Para solicitar la eliminación de tu opinión y del perfil asociado, escribe a asistencia con la referencia que aparece tras el envío o desde el correo que facilitaste.",
         "links": [
           {
             "label": "Enviar una solicitud de eliminación",
