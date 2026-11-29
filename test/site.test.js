@@ -32,3 +32,14 @@ for (const locale of ['en', 'fr', 'es']) {
     });
   }
 }
+
+for (const locale of ['en', 'fr', 'es']) {
+  test(locale + ' explains the optional PostHog collection on privacy and data pages', () => {
+    const prefix = locale === 'en' ? '' : locale + '/';
+    for (const page of ['privacy', 'data']) {
+      const html = readFileSync(new URL(prefix + page + '/index.html', output), 'utf8');
+      assert.match(html, /PostHog/);
+      assert.doesNotMatch(html, /<script\b/i);
+    }
+  });
+}

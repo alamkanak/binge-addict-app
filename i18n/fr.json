@@ -78,8 +78,12 @@
         "body": "L’app charge les illustrations auprès des hébergeurs indiqués par Trakt. Ils reçoivent votre adresse IP et la référence de l’image. Pour trouver où regarder un titre, l’app transmet à Trakt son identifiant et le pays choisi. Ouvrir un guide ou un lien peut transmettre le titre ou son identifiant et la région à TMDB, à JustWatch ou à la plateforme choisie. Si vous partagez un titre, son lien est envoyé à la destination de votre choix."
       },
       {
+        "title": "Analyse facultative de l’utilisation",
+        "body": "Si vous activez le partage des données d’utilisation, l’app envoie à PostHog aux États-Unis un identifiant d’installation aléatoire, la date et l’heure, la version de l’app et son numéro de compilation, ainsi que des événements liés aux premiers pas, au résultat de la connexion à Trakt, aux ajouts à la liste à voir et au marquage des titres comme vus. Ces événements excluent les titres, les recherches, les données du compte et les identifiants de connexion. L’app n’enregistre pas votre écran et n’utilise pas ces événements à des fins publicitaires. Vous pouvez activer ou désactiver le partage sur l’écran d’accueil ou dans Profil → Préférences d’affichage. Le désactiver arrête la collecte de nouveaux événements PostHog sur cette installation."
+      },
+      {
         "title": "Visites du site",
-        "body": "GitHub Pages héberge ce site et consigne les adresses IP des visiteurs à des fins de sécurité. Lorsque votre navigateur ouvre la page de retour après la connexion, son adresse peut contenir un code d’autorisation temporaire. L’app échange ce code directement avec Trakt. Le développeur n’utilise aucun kit publicitaire ou d’analyse d’audience dans l’app et n’ajoute aucun script de suivi au site.",
+        "body": "GitHub Pages héberge ce site et consigne les adresses IP des visiteurs à des fins de sécurité. Lorsque votre navigateur ouvre la page de retour après la connexion, son adresse peut contenir un code d’autorisation temporaire. L’app échange ce code directement avec Trakt. Ce site ne contient aucun script de suivi.",
         "links": [
           {
             "label": "Déclaration de confidentialité de GitHub",
@@ -164,6 +168,10 @@
             "href": "https://app.trakt.tv/settings/apps/connected"
           }
         ]
+      },
+      {
+        "title": "Analyse facultative de l’utilisation",
+        "body": "Vous pouvez activer ou désactiver le partage sur l’écran d’accueil ou dans Profil → Préférences d’affichage. Le désactiver arrête la collecte de nouveaux événements PostHog sur cette installation."
       },
       {
         "title": "Effacer les données de cet appareil",

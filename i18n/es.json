@@ -78,8 +78,12 @@
         "body": "La app solicita imágenes a los proveedores indicados por Trakt, que reciben tu dirección IP y la referencia de la imagen. Para buscar dónde ver un título, la app envía a Trakt el identificador y el país seleccionado. Si abres una guía o un enlace, TMDB, JustWatch o la plataforma elegida pueden recibir el título o su identificador y la región. Al compartir un título, se envía su enlace al destino que elijas."
       },
       {
+        "title": "Análisis opcional de uso",
+        "body": "Si activas el uso compartido de datos, la app envía a PostHog en Estados Unidos un identificador aleatorio de instalación, fechas y horas, la versión y compilación de la app y eventos de los primeros pasos, el resultado de la conexión con Trakt, los títulos añadidos a la lista y las acciones de marcar como visto. Se excluyen títulos, búsquedas, datos de la cuenta y credenciales. La app no graba la pantalla ni utiliza estos eventos para publicidad. Puedes activar o desactivar el envío en la pantalla de bienvenida o en Perfil → Preferencias de visualización. Al desactivarlo, se dejan de recopilar nuevos eventos de PostHog en esta instalación."
+      },
+      {
         "title": "Visitas al sitio",
-        "body": "GitHub Pages aloja este sitio y registra las direcciones IP de los visitantes por motivos de seguridad. Si el navegador abre la página de retorno tras el inicio de sesión, la URL puede contener un código de autorización de corta duración. La app intercambia el código directamente con Trakt. El desarrollador no utiliza herramientas de publicidad ni de análisis en la app ni añade scripts de seguimiento al sitio.",
+        "body": "GitHub Pages aloja este sitio y registra las direcciones IP de los visitantes por motivos de seguridad. Si el navegador abre la página de retorno tras el inicio de sesión, la URL puede contener un código de autorización de corta duración. La app intercambia el código directamente con Trakt. Este sitio no contiene scripts de seguimiento.",
         "links": [
           {
             "label": "Declaración de privacidad de GitHub",
@@ -164,6 +168,10 @@
             "href": "https://app.trakt.tv/settings/apps/connected"
           }
         ]
+      },
+      {
+        "title": "Análisis opcional de uso",
+        "body": "Puedes activar o desactivar el envío en la pantalla de bienvenida o en Perfil → Preferencias de visualización. Al desactivarlo, se dejan de recopilar nuevos eventos de PostHog en esta instalación."
       },
       {
         "title": "Borrar los datos de este dispositivo",

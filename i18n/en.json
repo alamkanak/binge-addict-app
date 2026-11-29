@@ -78,8 +78,12 @@
         "body": "The app requests artwork from the hosts listed by Trakt. Those hosts receive your IP address and the requested image. To find streaming options, the app sends the title identifier and selected country to Trakt. Opening a guide or provider link may send the title or identifier and region to TMDB, JustWatch or the chosen provider. Sharing sends the title link to the destination you select."
       },
       {
+        "title": "Optional app analytics",
+        "body": "If you turn on Share usage analytics, the app sends PostHog in the United States a random installation identifier, timestamps, app version and build, and events for onboarding, Trakt connection outcomes, watchlist saves and watched actions. Events describe the kind of action. They exclude titles, searches, account details and credentials. The app does not record your screen or use these events for advertising. You can turn usage analytics on or off at the welcome screen or in Profile → Viewing preferences. Turning it off stops collection of new PostHog events on this installation."
+      },
+      {
         "title": "Visiting this site",
-        "body": "GitHub Pages hosts this website and logs visitors’ IP addresses for security. The sign-in return URL can contain a short-lived authorization code when your browser reaches the fallback page. The app exchanges the code directly with Trakt. The developer uses no advertising or analytics SDKs in the app and adds no tracking scripts to this site.",
+        "body": "GitHub Pages hosts this website and logs visitors’ IP addresses for security. The sign-in return URL can contain a short-lived authorization code when your browser reaches the fallback page. The app exchanges the code directly with Trakt. This website has no tracking scripts.",
         "links": [
           {
             "label": "GitHub privacy statement",
@@ -164,6 +168,10 @@
             "href": "https://app.trakt.tv/settings/apps/connected"
           }
         ]
+      },
+      {
+        "title": "Optional app analytics",
+        "body": "You can turn usage analytics on or off at the welcome screen or in Profile → Viewing preferences. Turning it off stops collection of new PostHog events on this installation."
       },
       {
         "title": "Erase data on this device",
