@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node src/build.js && tailwindcss --config tailwind.config.cjs --output docs/assets/site.css --minify",
+    "build": "node --env-file-if-exists=.env src/build.js && tailwindcss --config tailwind.config.cjs --output docs/assets/site.css --minify",
     "test": "node --test"
   },
   "dependencies": {

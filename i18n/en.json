@@ -10,25 +10,39 @@
     "language": "Language"
   },
   "home": {
-    "eyebrow": "In development for iPhone and iPad",
-    "title": "Where did you leave off?",
-    "intro": "Find your next unwatched episode, keep a film for later, and see what airs this week. Your library stays in sync with Trakt.",
-    "features": [
-      {
-        "title": "Pick up at the next episode",
-        "body": "Open a series to see where you stopped. Mark an episode watched to update your history on Trakt."
+    "category": "TV & movie tracker",
+    "title": "Your next episode,",
+    "accent": "at a glance.",
+    "intro": "Open your library to the first episode you haven’t watched. Mark it watched in one tap, save films for later, and see when your shows return.",
+    "explore": "See how it works",
+    "tour": "Inside the app",
+    "availability": "In development for iPhone and iPad.",
+    "inside": "Plan your next watch.",
+    "insideIntro": "Find what’s airing this week and decide how much you want to know before you watch.",
+    "syncTitle": "Bring your Trakt library.",
+    "syncBody": "Sign in with Trakt to bring over your watchlist, history, and ratings. Mark an episode watched in Binge Addict and that progress follows you to your other Trakt apps.",
+    "stores": {
+      "apple": "Download on the App Store",
+      "google": "Get it on Google Play"
+    },
+    "shots": {
+      "library": "Library showing Severance, season 1, episode 3 as Up next, with a Mark watched button.",
+      "series": "Severance series details with viewing progress, episode guide, and where to watch.",
+      "calendar": "Release calendar showing upcoming episodes of Severance, The Bear, and Silo grouped by day.",
+      "episode": "Episode details showing the synopsis hidden and a Reveal button."
+    },
+    "features": {
+      "calendar": {
+        "label": "Release calendar",
+        "title": "Know when it’s back.",
+        "body": "See upcoming episodes and films by day. Set a release reminder or add the widget to keep the next premiere on your home screen."
       },
-      {
-        "title": "Plan your watch week",
-        "body": "See upcoming releases on your calendar or home screen. Choose when a reminder appears for a new episode."
-      },
-      {
-        "title": "Keep the surprise",
-        "body": "Hide titles and artwork for unwatched episodes. Reveal a synopsis when you’re ready."
+      "episode": {
+        "label": "Spoiler controls",
+        "title": "Keep the twist a surprise.",
+        "body": "Check your episode history while titles, stills, and summaries stay hidden for unwatched episodes. Tap Reveal when you’re ready."
       }
-    ],
-    "supportLink": "Get support",
-    "dataLink": "Manage your data"
+    }
   },
   "privacy": {
     "title": "Privacy policy",

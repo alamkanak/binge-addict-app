@@ -10,25 +10,39 @@
     "language": "Idioma"
   },
   "home": {
-    "eyebrow": "En desarrollo para iPhone y iPad",
-    "title": "¿Dónde te quedaste?",
-    "intro": "Encuentra el siguiente episodio, guarda una película para más tarde y consulta los estrenos de la semana. Tu biblioteca se sincroniza con Trakt.",
-    "features": [
-      {
-        "title": "Retoma la serie",
-        "body": "Abre una serie para ver dónde te quedaste. Marca un episodio como visto para actualizar tu historial en Trakt."
+    "category": "Seguimiento de series y películas",
+    "title": "Tu próximo episodio,",
+    "accent": "de un vistazo.",
+    "intro": "Abre tu biblioteca para encontrar el primer episodio que te falta. Márcalo como visto con un toque, guarda películas para después y descubre cuándo vuelven tus series.",
+    "explore": "Descubre la app",
+    "tour": "La app",
+    "availability": "En desarrollo para iPhone y iPad.",
+    "inside": "Planea tu próxima sesión.",
+    "insideIntro": "Consulta los estrenos de la semana y decide cuánto quieres saber antes de ver un episodio.",
+    "syncTitle": "Trae tu biblioteca de Trakt.",
+    "syncBody": "Inicia sesión con Trakt para recuperar tu lista de pendientes, tu historial y tus valoraciones. Al marcar un episodio como visto en Binge Addict, tu progreso se actualiza en tus otras apps de Trakt.",
+    "stores": {
+      "apple": "Descargar en el App Store",
+      "google": "Descargar en Google Play"
+    },
+    "shots": {
+      "library": "Biblioteca con el episodio 3 de la temporada 1 de Severance como próximo episodio y un botón para marcarlo como visto.",
+      "series": "Ficha de Severance con el progreso, la guía de episodios y dónde verla.",
+      "calendar": "Calendario de próximos episodios de Severance, The Bear y Silo agrupados por día.",
+      "episode": "Ficha de un episodio con la sinopsis oculta y un botón para revelarla."
+    },
+    "features": {
+      "calendar": {
+        "label": "Calendario de estrenos",
+        "title": "Entérate de cuándo vuelven.",
+        "body": "Consulta los próximos episodios y películas por día. Programa un recordatorio o añade el widget para ver el próximo estreno en la pantalla de inicio."
       },
-      {
-        "title": "Planea la semana",
-        "body": "Consulta los próximos estrenos en tu calendario o en la pantalla de inicio. Elige cuándo recibir un recordatorio de un episodio nuevo."
-      },
-      {
-        "title": "Evita los spoilers",
-        "body": "Oculta los títulos y las imágenes de los episodios pendientes. Descubre la sinopsis cuando quieras."
+      "episode": {
+        "label": "Control de spoilers",
+        "title": "Conserva la sorpresa.",
+        "body": "Revisa tu historial sin descubrir títulos, imágenes ni sinopsis de episodios pendientes. Muéstralos cuando quieras."
       }
-    ],
-    "supportLink": "Obtener ayuda",
-    "dataLink": "Gestionar tus datos"
+    }
   },
   "privacy": {
     "title": "Política de privacidad",

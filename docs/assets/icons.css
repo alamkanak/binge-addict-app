@@ -31,6 +31,9 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+.ph.ph-arrows-clockwise:before {
+  content: "\e094";
+}
 .ph.ph-calendar-dots:before {
   content: "\e7b4";
 }
@@ -40,20 +43,8 @@
 .ph.ph-film-slate:before {
   content: "\e8c2";
 }
-.ph.ph-film-strip:before {
-  content: "\e792";
-}
-.ph.ph-lifebuoy:before {
-  content: "\e63a";
-}
-.ph.ph-sparkle:before {
-  content: "\e6a2";
-}
-.ph.ph-star-four:before {
-  content: "\e6a4";
-}
-.ph.ph-ticket:before {
-  content: "\e490";
+.ph.ph-squares-four:before {
+  content: "\e464";
 }
 .ph.ph-translate:before {
   content: "\e4a2";
