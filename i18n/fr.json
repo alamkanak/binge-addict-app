@@ -1,0 +1,192 @@
+{
+  "language": "fr",
+  "languageLabel": "Français",
+  "brand": "Binge Addict",
+  "nav": {
+    "home": "Accueil",
+    "privacy": "Confidentialité",
+    "support": "Assistance",
+    "data": "Compte et données",
+    "language": "Langue"
+  },
+  "home": {
+    "eyebrow": "En développement pour iPhone et iPad",
+    "title": "Où en étiez-vous ?",
+    "intro": "Retrouvez votre prochain épisode, gardez un film pour plus tard et découvrez les sorties de la semaine. Votre bibliothèque se synchronise avec Trakt.",
+    "features": [
+      {
+        "title": "Reprendre au bon épisode",
+        "body": "Ouvrez une série pour retrouver le dernier épisode vu. Marquez le suivant comme vu pour mettre à jour votre historique sur Trakt."
+      },
+      {
+        "title": "Prévoir les sorties",
+        "body": "Consultez les sorties dans votre calendrier ou sur l’écran d’accueil. Choisissez quand recevoir un rappel pour un nouvel épisode."
+      },
+      {
+        "title": "Garder la surprise",
+        "body": "Masquez les titres et les images des épisodes encore à voir. Affichez le résumé quand vous le souhaitez."
+      }
+    ],
+    "supportLink": "Obtenir de l’aide",
+    "dataLink": "Gérer vos données"
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "intro": "Raquib Ul Alam développe Binge Addict. Cette politique couvre l’app pour iPhone et iPad, ce site et les demandes que vous adressez au développeur.",
+    "updated": "Mise à jour le 29 novembre 2026",
+    "sections": [
+      {
+        "title": "Connexion à Trakt",
+        "body": "Vous vous connectez à Trakt et autorisez Binge Addict à accéder à votre bibliothèque. Trakt gère vos identifiants. L’app conserve les jetons d’accès et de renouvellement dans le trousseau de l’appareil et communique directement avec Trakt via HTTPS. Le développeur n’exploite pas de serveur distinct pour les comptes ou les bibliothèques.",
+        "links": [
+          {
+            "label": "Politique de confidentialité de Trakt",
+            "href": "https://app.trakt.tv/privacy"
+          }
+        ]
+      },
+      {
+        "title": "Votre activité de visionnage",
+        "body": "L’app consulte votre identifiant et votre nom d’affichage Trakt, votre historique, votre liste à voir, vos notes, vos listes, votre calendrier et l’activité des personnes que vous suivez. Trakt reçoit vos recherches et enregistre vos modifications de statut de visionnage, de notes et de listes. Les commentaires que vous publiez sont transmis à Trakt pour y être lus. Vos réglages Trakt déterminent la visibilité de votre activité."
+      },
+      {
+        "title": "Données sur votre appareil",
+        "body": "Binge Addict met en cache la bibliothèque et les illustrations et conserve vos préférences, dont la région et les réglages de divulgâchage. Le widget utilise un résumé des sorties partagé par l’app. Avec votre autorisation, l’app programme des rappels sur l’appareil. La déconnexion efface les jetons, le profil actif, le contenu du widget et les rappels. Les bibliothèques en cache, les illustrations et les préférences peuvent subsister jusqu’à la suppression de l’app.",
+        "links": [
+          {
+            "label": "Effacer les données locales",
+            "href": "@data"
+          }
+        ]
+      },
+      {
+        "title": "Images, guides et partage",
+        "body": "L’app charge les illustrations auprès des hébergeurs indiqués par Trakt. Ils reçoivent votre adresse IP et la référence de l’image. Pour trouver où regarder un titre, l’app transmet à Trakt son identifiant et le pays choisi. Ouvrir un guide ou un lien peut transmettre le titre ou son identifiant et la région à TMDB, à JustWatch ou à la plateforme choisie. Si vous partagez un titre, son lien est envoyé à la destination de votre choix."
+      },
+      {
+        "title": "Visites du site",
+        "body": "GitHub Pages héberge ce site et consigne les adresses IP des visiteurs à des fins de sécurité. Lorsque votre navigateur ouvre la page de retour après la connexion, son adresse peut contenir un code d’autorisation temporaire. L’app échange ce code directement avec Trakt. Le développeur n’utilise aucun kit publicitaire ou d’analyse d’audience dans l’app et n’ajoute aucun script de suivi au site.",
+        "links": [
+          {
+            "label": "Déclaration de confidentialité de GitHub",
+            "href": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+          }
+        ]
+      },
+      {
+        "title": "Assistance, conservation et suppression",
+        "body": "Si vous écrivez au développeur, son compte Gmail reçoit votre adresse, votre message et les pièces jointes pour traiter votre demande. Vous pouvez demander l’effacement de cette correspondance. Trakt gère la conservation des données de votre compte Trakt. Les étapes ci-dessous permettent de révoquer l’accès, d’effacer des copies locales ou de demander une suppression.",
+        "links": [
+          {
+            "label": "Gérer ou supprimer des données",
+            "href": "@data"
+          },
+          {
+            "label": "alam.kanak@gmail.com",
+            "href": "mailto:alam.kanak@gmail.com"
+          }
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "Assistance",
+    "intro": "Obtenez de l’aide pour Binge Addict ou contactez son développeur, Raquib Ul Alam.",
+    "sections": [
+      {
+        "title": "Contacter le développeur",
+        "body": "Décrivez le problème par courriel en précisant le modèle de votre appareil et la version de l’app. En cas de problème de connexion, précisez à quelle étape vous êtes bloqué. N’incluez ni mot de passe, ni lien de connexion, ni code.",
+        "links": [
+          {
+            "label": "alam.kanak@gmail.com",
+            "href": "mailto:alam.kanak@gmail.com"
+          }
+        ]
+      },
+      {
+        "title": "Se connecter ou actualiser la bibliothèque",
+        "body": "Lancez la connexion à Trakt depuis Binge Addict. Autorisez l’accès dans le navigateur et laissez-le vous ramener à l’app. Si votre bibliothèque semble incomplète, ouvrez Profil et choisissez Synchroniser."
+      },
+      {
+        "title": "Confidentialité et compte",
+        "body": "Vous pouvez effacer les données d’un appareil, révoquer l’accès à Trakt ou demander un effacement au développeur.",
+        "links": [
+          {
+            "label": "Gérer votre compte et vos données",
+            "href": "@data"
+          },
+          {
+            "label": "Lire la politique de confidentialité",
+            "href": "@privacy"
+          }
+        ]
+      },
+      {
+        "title": "Commentaires et signalements",
+        "body": "Les commentaires sont publiés sur Trakt. Restez dans le sujet du film ou de la série. Le harcèlement, les menaces, les discours haineux, l’exploitation sexuelle et les messages indésirables sont interdits. Pour signaler un commentaire au développeur de Binge Addict, envoyez par courriel le titre, le nom de l’auteur et l’endroit où vous l’avez vu.",
+        "links": [
+          {
+            "label": "alam.kanak@gmail.com",
+            "href": "mailto:alam.kanak@gmail.com"
+          }
+        ]
+      },
+      {
+        "title": "À propos de Trakt",
+        "body": "Binge Addict utilise Trakt. Trakt ne parraine ni ne certifie Binge Addict."
+      }
+    ]
+  },
+  "data": {
+    "title": "Compte et données",
+    "intro": "Binge Addict utilise votre compte Trakt existant. Choisissez ce que vous souhaitez supprimer.",
+    "sections": [
+      {
+        "title": "Déconnecter Binge Addict",
+        "body": "Dans Profil, déconnectez-vous. Pour révoquer l’accès auprès de Trakt, ouvrez la liste des applications connectées et retirez Binge Addict. Votre historique, vos notes et vos listes restent sur Trakt.",
+        "links": [
+          {
+            "label": "Gérer les applications connectées à Trakt",
+            "href": "https://app.trakt.tv/settings/apps/connected"
+          }
+        ]
+      },
+      {
+        "title": "Effacer les données de cet appareil",
+        "body": "Déconnectez-vous pour effacer les jetons, le résumé du widget et les rappels. Sur l’iPhone ou l’iPad, choisissez ensuite Supprimer l’app pour effacer les bibliothèques en cache, les illustrations et les préférences. Décharger l’app conserve ses documents et ses données. Répétez l’opération sur chaque appareil concerné."
+      },
+      {
+        "title": "Supprimer des données ou votre compte Trakt",
+        "body": "Vous pouvez retirer des éléments ou des notes dans votre bibliothèque. Pour effacer davantage de données ou supprimer définitivement votre compte Trakt pour toutes les applications connectées, ouvrez les réglages avancés de Trakt et choisissez l’option appropriée. Si vous avez Trakt VIP, annulez d’abord le renouvellement auprès du service qui vous facture.",
+        "links": [
+          {
+            "label": "Ouvrir les réglages de suppression de Trakt",
+            "href": "https://app.trakt.tv/settings/advanced"
+          },
+          {
+            "label": "Politique de confidentialité de Trakt",
+            "href": "https://app.trakt.tv/privacy"
+          }
+        ]
+      },
+      {
+        "title": "Demander un effacement par courriel",
+        "body": "Pour effacer votre correspondance avec le développeur de Binge Addict, écrivez depuis l’adresse utilisée pour l’assistance et indiquez les messages concernés. Vous pouvez aussi demander de l’aide pour déconnecter un compte ou effacer les données d’un appareil. N’envoyez jamais de mot de passe, de lien de connexion ni de code d’authentification.",
+        "links": [
+          {
+            "label": "Envoyer une demande d’effacement",
+            "href": "mailto:alam.kanak@gmail.com?subject=Binge%20Addict%20%2F%20Demande%20d%27effacement"
+          },
+          {
+            "label": "alam.kanak@gmail.com",
+            "href": "mailto:alam.kanak@gmail.com"
+          }
+        ]
+      }
+    ]
+  },
+  "callback": {
+    "title": "Revenir à Binge Addict",
+    "intro": "Si votre bibliothèque ne s’est pas ouverte, revenez dans Binge Addict et recommencez la connexion. Vous pouvez fermer cette page."
+  }
+}

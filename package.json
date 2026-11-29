@@ -1,0 +1,20 @@
+{
+  "name": "binge-addict-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.js && tailwindcss --config tailwind.config.cjs --output docs/assets/site.css --minify",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@phosphor-icons/web": "2.1.2",
+    "htm": "3.1.1",
+    "preact": "11.2.0",
+    "preact-render-to-string": "6.8.3"
+  },
+  "devDependencies": {
+    "postcss": "8.5.34",
+    "subset-font": "2.9.0",
+    "tailwindcss": "3.4.17"
+  }
+}
