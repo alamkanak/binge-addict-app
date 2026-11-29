@@ -105,7 +105,7 @@
       },
       {
         "title": "Sign in or refresh your library",
-        "body": "Start in Binge Addict and choose Sign in with Trakt. Approve access in the browser and let it return you to the app. If the library looks out of date, open Profile and choose Sync now."
+        "body": "Start in Binge Addict and choose Sign in with Trakt. Trakt currently displays the app name Series Addict. Approve access in the browser and let it return you to the app. If the library looks out of date, open Profile and choose Sync now."
       },
       {
         "title": "Privacy and account requests",
@@ -143,7 +143,7 @@
     "sections": [
       {
         "title": "Disconnect Binge Addict",
-        "body": "In Profile, choose Sign out. To revoke the app’s access on Trakt, open Connected apps and remove Binge Addict. Your history, ratings and lists remain available on Trakt.",
+        "body": "In Profile, choose Sign out. To revoke the app’s access on Trakt, open Connected apps and remove Series Addict, the Trakt registration shared by both apps. This also revokes access for the original Series Addict app. Your history, ratings and lists remain available on Trakt.",
         "links": [
           {
             "label": "Manage connected apps on Trakt",

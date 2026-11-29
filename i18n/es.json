@@ -105,7 +105,7 @@
       },
       {
         "title": "Iniciar sesión o actualizar la biblioteca",
-        "body": "Inicia sesión con Trakt desde Binge Addict. Autoriza el acceso en el navegador y deja que te devuelva a la app. Si los cambios no aparecen en tu biblioteca, abre Perfil y elige Sincronizar."
+        "body": "Inicia sesión con Trakt desde Binge Addict. Trakt muestra actualmente el nombre Series Addict. Autoriza el acceso en el navegador y deja que te devuelva a la app. Si los cambios no aparecen en tu biblioteca, abre Perfil y elige Sincronizar."
       },
       {
         "title": "Privacidad y solicitudes sobre la cuenta",
@@ -143,7 +143,7 @@
     "sections": [
       {
         "title": "Desconectar Binge Addict",
-        "body": "En Perfil, elige Cerrar sesión. Para revocar el acceso desde Trakt, abre las aplicaciones conectadas y elimina Binge Addict. El historial, las valoraciones y las listas se conservan en Trakt.",
+        "body": "En Perfil, elige Cerrar sesión. Para revocar el acceso desde Trakt, abre las aplicaciones conectadas y elimina Series Addict, el nombre que comparten las dos apps en Trakt. Esto también revoca el acceso de la app Series Addict original. El historial, las valoraciones y las listas se conservan en Trakt.",
         "links": [
           {
             "label": "Gestionar aplicaciones conectadas a Trakt",
