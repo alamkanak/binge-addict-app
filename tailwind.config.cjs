@@ -22,7 +22,7 @@ module.exports = {
       gridTemplateColumns: { hero: '0.98fr 1.02fr' },
       maxWidth: { frame: '82rem', stage: '39rem', readable: '33rem' },
       width: { 'mobile-front': '59%', 'mobile-back': '47%', front: '49%', back: '42%', island: '23%', feature: 'min(70%, 18rem)' },
-      height: { island: '2%', feature: 'clamp(18rem, 29vw, 24rem)' },
+      height: { island: '2%', feature: 'clamp(21rem, 37vw, 30rem)' },
       inset: { 'mobile-front': '4%', 'mobile-back': '2%', front: '10%', back: '5%', island: '2.7%' },
       padding: { device: '1.9%' },
       borderRadius: { device: '16% / 7.5%', glass: '14% / 6.5%' },
