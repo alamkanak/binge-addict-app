@@ -2,11 +2,12 @@ import { h } from 'preact';
 import htm from 'htm';
 
 const html = htm.bind(h);
-const frame = 'mx-auto w-full max-w-frame px-6 sm:px-10 lg:px-14';
+const frame = 'mx-auto w-full max-w-frame px-5 sm:px-10 lg:px-14';
 const rule = 'border-rule dark:border-edge';
 const muted = 'text-muted dark:text-mist';
 const accent = 'text-leaf dark:text-mint';
 const link = 'underline decoration-current/40 underline-offset-4 hover:decoration-current';
+const navTarget = 'inline-flex min-h-11 min-w-11 items-center justify-center';
 const focus = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-leaf dark:focus-visible:outline-mint';
 
 function Icon({ name, size = 'text-xl' }) {
@@ -16,16 +17,16 @@ function Icon({ name, size = 'text-xl' }) {
 function Header({ t, href, local, page }) {
   const home = page === 'home';
   return html`<header class=${home ? 'border-b border-ivory/10 bg-cinema text-ivory' : 'border-b ' + rule}>
-    <div class=${frame + ' flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-4 sm:py-5'}>
-      <a class=${'flex items-center gap-3 text-xl font-bold tracking-tight ' + focus} href=${local('home')}>
+    <div class=${frame + ' flex flex-wrap items-center justify-between gap-x-4 gap-y-1 py-2 sm:py-4'}>
+      <a class=${navTarget + ' gap-3 text-xl font-bold tracking-tight ' + focus} href=${local('home')}>
         <img class="h-9 w-9 rounded-xl" src=${href('assets/app-icon.png')} width="36" height="36" alt=""/>
         ${t.brand}
       </a>
       <nav class="flex flex-wrap items-center gap-x-4 sm:gap-x-7">
-        ${home && html`<a href="#inside" class=${'hidden py-2 text-sm font-semibold hover:underline sm:inline ' + focus}>${t.home.tour}</a>`}
+        ${home && html`<a href="#inside" class=${'hidden min-h-11 items-center text-sm font-semibold hover:underline sm:inline-flex ' + focus}>${t.home.tour}</a>`}
         ${(home ? ['support'] : ['support', 'privacy']).map(id => html`<a href=${local(id)}
           aria-current=${page === id ? 'page' : undefined}
-          class=${'py-2 text-sm font-semibold hover:underline ' + focus}>${t.nav[id]}</a>`)}
+          class=${navTarget + ' text-sm font-semibold hover:underline ' + focus}>${t.nav[id]}</a>`)}
       </nav>
     </div>
   </header>`;
@@ -33,15 +34,15 @@ function Header({ t, href, local, page }) {
 
 function Footer({ lang, t, locales, local, page }) {
   return html`<footer class=${'mt-auto border-t ' + rule}>
-    <div class=${frame + ' flex flex-wrap items-center justify-between gap-x-6 gap-y-4 py-6 text-sm'}>
-      <nav class="flex flex-wrap items-center gap-x-5 gap-y-2">
-        ${['support', 'privacy', 'data'].map(id => html`<a href=${local(id)} class=${link + ' ' + focus}>${t.nav[id]}</a>`)}
+    <div class=${frame + ' flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-4 text-sm'}>
+      <nav class="flex flex-wrap items-center gap-x-5">
+        ${['support', 'privacy', 'data'].map(id => html`<a href=${local(id)} class=${navTarget + ' ' + link + ' ' + focus}>${t.nav[id]}</a>`)}
       </nav>
-      <nav aria-label=${t.nav.language} class="flex items-center gap-3">
+      <nav aria-label=${t.nav.language} class="flex flex-wrap items-center gap-x-3">
         <${Icon} name="translate" />
         ${Object.entries(locales).map(([code, text]) => html`<a href=${local(page, code)} lang=${code}
           hreflang=${code} aria-current=${code === lang ? 'true' : undefined}
-          class=${'py-2 ' + focus + (code === lang ? ' font-bold ' + accent : ' hover:underline')}>
+          class=${navTarget + ' ' + focus + (code === lang ? ' font-bold ' + accent : ' hover:underline')}>
           ${text.languageLabel}</a>`)}
       </nav>
     </div>
@@ -52,29 +53,39 @@ function Device({ shot, t, lang, href, priority = false }) {
   return html`<div class="relative rounded-device bg-bezel p-device shadow-device ring-1 ring-ivory/40">
     <img class="block h-auto w-full rounded-glass bg-night" src=${href('assets/screens/' + shot + '-' + lang + '.webp')}
       width="640" height="1391" alt=${t.home.shots[shot]}
-      loading=${priority ? 'eager' : 'lazy'} fetchpriority=${priority ? 'high' : undefined} decoding="async"/>
+      loading=${priority ? 'eager' : 'lazy'} fetchpriority=${priority ? 'high' : undefined} decoding=${priority ? 'auto' : 'async'}/>
     <span aria-hidden="true" class="pointer-events-none absolute left-1/2 top-island h-island w-island -translate-x-1/2 rounded-full bg-bezel"></span>
   </div>`;
 }
 
+const heroActionStyles = {
+  primary: 'bg-mint text-cinema hover:bg-ticket',
+  secondary: 'text-ivory',
+  store: 'bg-ivory text-cinema hover:bg-ticket',
+};
+
+function HeroAction({ href, icon, label, variant }) {
+  return html`<a href=${href} class=${'group inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-center font-semibold ' + heroActionStyles[variant] + ' ' + focus}>
+    <${Icon} name=${icon} size=${variant === 'store' ? 'text-2xl' : 'text-xl'}/>
+    <span class=${variant === 'secondary' ? 'underline decoration-mint/50 underline-offset-4 group-hover:decoration-mint' : undefined}>${label}</span>
+  </a>`;
+}
+
 function DownloadLinks({ t, stores }) {
   const c = t.home;
-  return html`<div class="mt-8 flex flex-wrap items-center gap-3">
-    ${stores.map(({id, href}) => html`<a href=${href} class=${'inline-flex items-center gap-3 rounded-xl bg-ivory px-5 py-3 font-semibold text-cinema hover:bg-ticket ' + focus}>
-      <${Icon} name=${id === 'apple' ? 'apple-logo' : 'google-play-logo'} size="text-2xl"/>
-      ${c.stores[id]}</a>`)}
-    <a href="#inside" class=${'inline-flex items-center gap-2 rounded-xl px-5 py-3 font-semibold ' + focus + (stores.length
-      ? ' text-ivory underline decoration-mint/50 underline-offset-4' : ' bg-mint text-cinema hover:bg-ticket')}>
-      <${Icon} name="squares-four"/>${c.explore}</a>
+  return html`<div class="mt-6 grid gap-1 sm:mt-8 sm:flex sm:flex-wrap sm:gap-3">
+    ${stores.map(({id, href}) => html`<${HeroAction} href=${href} variant="store"
+      icon=${id === 'apple' ? 'apple-logo' : 'google-play-logo'} label=${c.stores[id]}/>`)}
+    <${HeroAction} href="#inside" variant=${stores.length ? 'secondary' : 'primary'} icon="squares-four" label=${c.explore}/>
   </div>`;
 }
 
 function Showcase(props) {
-  return html`<div class="relative isolate mx-auto aspect-stage w-full max-w-stage self-end overflow-hidden lg:mx-0">
-    <div class="absolute right-mobile-back top-back w-mobile-back rotate-6 sm:right-back sm:w-back">
-      <${Device} ...${props} shot="series"/>
+  return html`<div class="isolate mx-auto grid w-full max-w-sm grid-cols-12 items-start px-4 pb-6 pt-3 sm:px-6 lg:max-w-stage lg:py-8">
+    <div class="col-start-7 col-end-13 row-start-1 rotate-3">
+      <${Device} ...${props} shot="series" priority/>
     </div>
-    <div class="absolute left-mobile-front top-front w-mobile-front -rotate-6 sm:left-front sm:w-front">
+    <div class="col-start-1 col-end-8 row-start-1 mt-6 -rotate-3 sm:mt-8">
       <${Device} ...${props} shot="library" priority/>
     </div>
   </div>`;
@@ -90,8 +101,8 @@ function FeatureCard({ shot, feature, ...props }) {
       <h3 class="font-display text-card">${feature.title}</h3>
       <p class=${'mt-3 max-w-md leading-relaxed ' + muted}>${feature.body}</p>
     </div>
-    <div class="relative mt-auto flex h-feature justify-center overflow-hidden pt-2">
-      <div class="w-feature self-start"><${Device} ...${props} shot=${shot}/></div>
+    <div class="mt-auto flex justify-center px-4 pb-6 pt-2 sm:pb-8">
+      <div class="w-feature"><${Device} ...${props} shot=${shot}/></div>
     </div>
   </article>`;
 }
@@ -105,11 +116,11 @@ function Home(props) {
         src=${href('assets/screens/severance-still.webp')} width="956" height="376"/>
       <div aria-hidden="true" class="absolute inset-0 -z-10 bg-gradient-to-r from-cinema via-cinema/90 to-cinema/20"></div>
       <div class=${frame + ' grid items-center lg:grid-cols-hero lg:gap-6'}>
-        <div class="relative z-10 pb-4 pt-9 sm:pt-16 lg:py-20">
-          <p class="mb-5 flex items-center gap-2 text-sm font-semibold tracking-wide text-mint">
+        <div class="relative z-10 min-w-0 pb-3 pt-7 sm:pt-12 lg:py-16">
+          <p class="mb-3 flex items-center gap-2 text-sm font-semibold tracking-wide text-mint sm:mb-5">
             <${Icon} name="film-slate"/>${c.category}</p>
-          <h1 class="font-display text-hero">${c.title}<br/><em class="text-mint">${c.accent}</em></h1>
-          <p class="mt-5 max-w-readable text-lg leading-relaxed text-fog sm:text-xl">${c.intro}</p>
+          <h1 class="text-balance font-display text-hero lg:text-hero-wide">${c.title}<br/><em class="text-mint">${c.accent}</em></h1>
+          <p class="mt-4 max-w-readable leading-relaxed text-fog sm:mt-5 sm:text-xl">${c.intro}</p>
           <${DownloadLinks} t=${t} stores=${stores}/>
           ${!stores.length && html`<p class="mt-4 text-sm text-fog">${c.availability}</p>`}
         </div>

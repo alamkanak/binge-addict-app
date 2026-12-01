@@ -47,3 +47,19 @@ test('an invalid configured download URL fails the build with the variable name'
     assert.throws(() => storeLinks({ APP_STORE_URL: bad }), /APP_STORE_URL/);
   }
 });
+
+test('the secondary tour link underlines only its label and keeps the icon inside the link', () => {
+  const page = renderHome('en', { APP_STORE_URL: apple });
+  const tour = page.match(/<a href="#inside" class="([^"]*)">(<i [^>]*ph-squares-four[^>]*><\/i>)(.*?)<\/a>/);
+  assert.ok(tour);
+  assert.ok(!tour[1].split(' ').includes('underline'));
+  assert.match(tour[3], /<span class="[^"]*\bunderline\b[^"]*">See how it works<\/span>/);
+});
+
+test('both hero screens load eagerly while the feature screens load on demand', () => {
+  const page = renderHome('en', {});
+  for (const [shot, loading] of Object.entries({ library: 'eager', series: 'eager', calendar: 'lazy', episode: 'lazy' })) {
+    const image = page.match(new RegExp('<img [^>]*screens/' + shot + '-en\\.webp"[^>]*>'))?.[0];
+    assert.ok(image?.includes('loading="' + loading + '"'), shot);
+  }
+});

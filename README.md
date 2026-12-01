@@ -6,6 +6,8 @@ Public home, support, privacy, account and data instructions, and Trakt sign-in 
 
 Use Node.js 22.12 or later. Run `npm ci`, `npm run build`, and `npm test`. Serve the generated `docs/` directory with a static HTTP server to preview. Preact renders every locale at build time. Tailwind utilities, Phosphor fonts, the app icon, and localized device screenshots are served locally. Pages remain readable without JavaScript.
 
+To run the responsive layout tests, install Chromium with `npx playwright install chromium`, then run `npm run test:layout` after building.
+
 Edit the dictionaries in `i18n/` and the shared templates in `src/`. The theme is defined in `tailwind.config.cjs`. Commit the regenerated `docs/` directory with source changes. GitHub Actions rebuilds and tests the site on pushes to `main`, then publishes `docs/` to GitHub Pages.
 
 ## Download buttons
